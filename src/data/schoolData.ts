@@ -1,4 +1,4 @@
-﻿export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "/ssm";
+﻿export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "/projectssm";
 
 export function withBasePath(path: string): string {
   if (!path.startsWith("/") || (BASE_PATH && path.startsWith(`${BASE_PATH}/`))) {
